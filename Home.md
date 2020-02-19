@@ -8,5 +8,5 @@ Curious about the name Licit? What we use the editor for is typically very compl
 
 * [Chan Zuckerberg Initiative](https://chanzuckerberg.com/)  ![Logo](https://chanzuckerberg.com/wp-content/themes/czi/img/logo.svg) for their initial work used in this fork and continued contributions, thoughts, and insights!
 * [Firmusoft Solutions](http://firmusoft.com/)  ![Logo](http://firmusoft.com/images/logo.png) for their contributions and continued support.
-* [Modus Operandi](https://modusoperandi.com/) ![Logo](http://www.modusoperandi.com/wp-content/uploads/2014/12/MO-logo-DRKonT-SVG.svg) for their support of this site and code contributions.
+* [Modus Operandi](https://modusoperandi.com/) <a href="url"><img src="http://www.modusoperandi.com/wp-content/uploads/2014/12/MO-logo-DRKonT-SVG.svg" height="40" ></a> for their support of this site and code contributions.
 
