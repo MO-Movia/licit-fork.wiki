@@ -1,4 +1,4 @@
-# Welcome to the [licit](https://github.com/MO-Movia/licit/wiki/What's-in-a-name%3F) wiki!
+# Welcome to the [licit](https://github.com/MO-Movia/licit/wiki/Why-the-(licit)-name%3F) wiki!
 
 **A big shout out to the following organizations:**
 
